@@ -1,0 +1,4 @@
+{"event_id":"E001","order_id":"O101","version":1,"order_date":"2027-01-03","status":"paid","amount_cents":1200}
+{"event_id":"E002","order_id":"O102","version":1,"order_date":"2027-01-03","status":"paid","amount_cents":2500}
+{"event_id":"E003","order_id":"O103","version":1,"order_date":"2027-01-04","status":"pending","amount_cents":900}
+{"event_id":"E004","order_id":"O104","version":1,"order_date":"2027-01-05","status":"paid","amount_cents":600}
