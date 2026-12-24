@@ -2,9 +2,9 @@
 
 [![Tests](https://github.com/BRAHMAREDDY-MADDIREDDY/incremental-warehouse-lab/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/BRAHMAREDDY-MADDIREDDY/incremental-warehouse-lab/actions/workflows/tests.yml)
 
-A runnable, AI-assisted portfolio learning prototype for **incremental data engineering**. Synthetic e-commerce order snapshots demonstrate event replay, deduplication, corrections, version-aware merges, transactional ingestion and reliable daily revenue metrics.
+A runnable portfolio learning prototype for **incremental data engineering**. Synthetic e-commerce order snapshots demonstrate event replay, deduplication, corrections, version-aware merges, transactional ingestion and reliable daily revenue metrics.
 
-**Résumé (FR)** : prototype pédagogique de data engineering créé avec assistance IA, sur des commandes e-commerce synthétiques. Le pipeline Python/SQLite illustre les couches bronze, silver et gold, le chargement incrémental, les corrections tardives, le contrôle des doublons et la validation indépendante des agrégats. Les tests démontrent notamment l'idempotence et l'annulation transactionnelle d'un lot invalide. Aucun entrepôt distribué ni environnement de production n'est utilisé.
+**Résumé (FR)** : prototype pédagogique de data engineering, sur des commandes e-commerce synthétiques. Le pipeline Python/SQLite illustre les couches bronze, silver et gold, le chargement incrémental, les corrections tardives, le contrôle des doublons et la validation indépendante des agrégats. Les tests démontrent notamment l'idempotence et l'annulation transactionnelle d'un lot invalide. Aucun entrepôt distribué ni environnement de production n'est utilisé.
 
 ## Architecture
 
